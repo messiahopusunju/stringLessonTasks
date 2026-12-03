@@ -84,13 +84,13 @@
 // firstTwo('abcdefg') → ab
 // firstTwo('ab') → ab
 
-function firstTwo(str) {
+// function firstTwo(str) {
 
-    if (str.length < 2) {
+//     if (str.length < 2) {
 
-        return str;
+//         return str;
 
-    }
-    return str.slice(0, 2);
+//     }
+//     return str.slice(0, 2);
 
-}
+// }
