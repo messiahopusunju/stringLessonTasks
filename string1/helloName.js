@@ -68,9 +68,9 @@
 // extraEnd('ab') → ababab
 // extraEnd('Hi') → HiHiHi
 
-function extraEnd(str) {
+// function extraEnd(str) {
 
-    let lastTwoChars = str.slice(-2);
-    return lastTwoChars.repeat(3);
+//     let lastTwoChars = str.slice(-2);
+//     return lastTwoChars.repeat(3);
 
-}
+// }
