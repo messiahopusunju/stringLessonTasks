@@ -36,8 +36,25 @@
 // makeTags('em', 'Hello') → <em>Hello</em>
 // makeTags('cite', 'Yay') → <cite>Yay</cite>
 
-function makeTags(tag, word ){
+// function makeTags(tag, word ){
 
-    return `<${tag}>${word}</${tag}>`;
+//     return `<${tag}>${word}</${tag}>`;
+
+// }
+
+// String-1 -- makeOutWord
+// Given an "out" string length 4, such as "<<>>", and a word, return a new string where the word is in the middle of the out string, e.g. "<>".
+// Note: use str.slice(i, j) to extract the string starting at index i and going up to but not including index j.
+
+// Examples
+
+// makeOutWord('{{}}', 'Yay') → {{Yay}}
+// makeOutWord('(())', 'WooHoo') → ((WooHoo))
+// makeOutWord('[[]]', 'word') → [[word]]
+
+function makeOutWord(out,word) {
+
+    return `${out.slice(0,2)}${word}${out.slice(2,4)}`;
+    
 
 }
