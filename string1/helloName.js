@@ -104,9 +104,9 @@
 // firstHalf('HelloThere') → Hello
 // firstHalf('abcdefg') → abc
 
-function firstHalf(str) {
+// function firstHalf(str) {
 
-    let halfLenght = str.length / 2;
-    return str.slice(0, halfLenght);
+//     let halfLenght = str.length / 2;
+//     return str.slice(0, halfLenght);
 
-}
+// }
