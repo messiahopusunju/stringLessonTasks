@@ -52,9 +52,9 @@
 // makeOutWord('(())', 'WooHoo') → ((WooHoo))
 // makeOutWord('[[]]', 'word') → [[word]]
 
-function makeOutWord(out,word) {
+// function makeOutWord(out,word) {
 
-    return `${out.slice(0,2)}${word}${out.slice(2,4)}`;
+//     return `${out.slice(0,2)}${word}${out.slice(2,4)}`;
     
 
-}
+// }
