@@ -401,3 +401,23 @@
 //     }
 //     return str.slice(0, str.length - 2) + str[str.length - 1] + str[str.length - 2];
 // }
+
+// String-1 -- seeColor
+// Given a string, if the string begins with "red" or "blue" return that color string, otherwise return the empty string.
+
+// Examples
+
+// seeColor('redxx') → red
+// seeColor('xxred') →
+// seeColor('blueTimes') → blue
+
+// function seeColor(str) {
+
+//     if (str.startsWith("red")) {
+//         return "red";
+//     } else if (str.startsWith("blue")) {
+//         return "blue";
+//     } else {
+//         return "";
+//     }
+// }
