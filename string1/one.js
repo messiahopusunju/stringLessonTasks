@@ -173,3 +173,36 @@
 
 //     return `${str.slice(2)}${str.slice(0, 2)}`;
 // }
+
+// String-1 -- right2
+// Given a string, return a "rotated right 2" version where the last 2 chars are moved to the start. The string length will be at least 2.
+
+// Examples
+
+// right2('Hello') → loHel
+// right2('java') → vaja
+// right2('Hi') → Hi
+
+// function right2(str) {
+
+//     return `${str.slice(-2)}${str.slice(0, -2)}`;
+// }
+
+// String-1 -- theEnd
+// Given a string, return a string length 1 from its front, unless the parameter front is false, in which case return a string length 1 from its back. The string will be non-empty.
+
+// Examples
+
+// theEnd('Hello', true) → H
+// theEnd('Hello', false) → o
+// theEnd('oh', true) → o
+
+// function theEnd(str, front) {
+
+//     if (front) {
+//         return str[0];
+//     } else {
+//         return str[str.length - 1];
+//     }
+
+// }
