@@ -260,3 +260,20 @@
 //     return "ly" === str.slice(-2) ? true : false;
 
 // }
+
+// String-1 -- nTwice
+// Given a string and a number n, return a string made of the first and last n chars from the string. The string length will be at least n.
+
+// Examples
+
+// nTwice('hello', 2) → helo
+// nTwice('Chocolate', 3) → Choate
+// nTwice('Chocolate', 1) → Ce
+
+// function nTwice(str, n) {
+
+//     let firstNChars = str.slice(0, n);
+//     let lastNChars = str.slice(-n);
+//     return firstNChars + lastNChars;
+
+// }
