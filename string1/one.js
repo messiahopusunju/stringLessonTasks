@@ -224,3 +224,24 @@
 //     return str.slice(1, -1);
 
 // }
+
+// String-1 -- middleTwo
+// Given a string of even length, return a string made of the middle two chars, so the string "string" yields "ri". The string length will be at least 2. If the string is an odd length, just return the character at the middle of the string.
+// Note: you can use Math.floor(num) to round a number down to the nearest integer.
+
+// Examples
+
+// middleTwo('string') → ri
+// middleTwo('code') → od
+// middleTwo('Practice') → ct
+
+// function middleTwo(str) {
+
+//     let middleIndex = Math.floor(str.length / 2);
+
+//     if (str.length % 2 === 0) {
+//         return str.slice(middleIndex - 1, middleIndex + 1);
+//     } else {
+//         return str[middleIndex];
+//     }
+// }
